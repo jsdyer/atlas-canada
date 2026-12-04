@@ -80,7 +80,20 @@ def main():
                 assert page.locator("#traces li.trace").count() == 1
                 assert "CA → US → CA" in page.locator("#traces").inner_text()
                 assert "<i>x</i>" in page.locator("#traces").inner_text() and page.locator("#traces i").count() == 0
-                assert page.locator("#trend rect").count() == 2
+                assert page.locator("#trend button").count() == 2
+                assert "Possible detour" in page.inner_text("#route-card")
+                assert "Zayo" in page.inner_text("#evidence")
+                page.locator(".bands button").first.click()
+                assert "TELUS" in page.inner_text("#evidence")
+                assert "measurement=101&probe=9001" in page.get_attribute("#permalink", "href")
+                page.select_option("#route-select", "100/9002")
+                page.wait_for_function("document.querySelector('#route-card').innerText.includes('excluded')")
+                page.reload()
+                page.wait_for_selector("#journey:not([hidden])")
+                assert "excluded" in page.inner_text("#route-card")
+                page.locator("#targets button").first.click()
+                assert not page.is_checked("#only-left")
+                page.select_option("#target-filter", "")
                 page.locator("#only-left").uncheck()
                 assert page.locator("#traces li.trace").count() == 2
                 page.locator("#network-filter").select_option("AS577")
@@ -96,6 +109,9 @@ def main():
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
+                page.goto(f"http://127.0.0.1:{server.server_port}/atlas-canada/routes/")
+                assert page.locator(".bands").count() >= 3
+                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: captures, filters, trend, probe lookup, safe text and mobile layout")

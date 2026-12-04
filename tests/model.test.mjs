@@ -67,3 +67,20 @@ test('unknown endpoint eligibility does not become a zero percent result', () =>
   assert.equal(networkRows({summary:{by_probe_network:{unknown:{traces:3,left_country:0,eligible:0}}}})[0].pct, null);
   assert.deepEqual(trend({captures:[{id:'old',traces:3,left_country:0}]}), []);
 });
+
+import {groups, verdict, alternative, routeHash} from '../web/model.mjs';
+
+test('keep separate country runs, including unknown addresses between two Canadian ones', () => {
+  const t = {hops:['CA',null,null,'CA','US','CA'].map(country=>({country}))};
+  assert.deepEqual(groups(t).map(g=>[g.country,g.replies.length]),[['CA',1],[null,2],['CA',1],['US',1],['CA',1]]);
+  assert.match(verdict({...t,reached:false}),/excluded/);
+  assert.match(verdict({hops:[],reached:true,eligible:true}),/No public replies/);
+});
+
+test('a comparison keeps the same measurement and prefers a different outcome',()=>{
+  const t={measurement:7,probe:1,target:'x',eligible:true,left_country:true};
+  const alt={...t,probe:3,left_country:false};
+  assert.equal(alternative([t,{...t,probe:2},alt],t),alt);
+  assert.equal(alternative([t,{...alt,measurement:8}],t),undefined);
+  assert.equal(routeHash('saved',t),'#capture=saved&measurement=7&probe=1');
+});

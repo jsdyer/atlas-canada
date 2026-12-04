@@ -1,0 +1,17 @@
+[
+  {
+    "capture": "2026-12-04T1821Z", "measurement": 248668049, "probe": 17620,
+    "label": "A US clue on the way to Québec",
+    "note": "Four public replies have US labels between Canadian ones. This is the pattern people call a boomerang route. Six steps gave no reply, so the full path is still uncertain."
+  },
+  {
+    "capture": "2026-12-04T1821Z", "measurement": 248668049, "probe": 1006982,
+    "label": "Same destination, different evidence",
+    "note": "Another Canadian probe reached the same Beauharnois server. Every public reply has a Canadian label. Eight steps gave no reply, so an international segment could still be hidden."
+  },
+  {
+    "capture": "2026-12-04T1821Z", "measurement": 248668060, "probe": 1010446,
+    "label": "Japan on the way to Mississauga?",
+    "note": "Look at the addresses around the Japan label. All three belong to Hurricane Electric. One network can operate in many countries and a database can misplace an address. This test alone cannot establish that the traffic reached Japan."
+  }
+]

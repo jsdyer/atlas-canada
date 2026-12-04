@@ -92,3 +92,30 @@ export function probeSummary(data) {
     connected: data.status?.name === 'Connected',
   };
 }
+
+// Gaps without a recorded position cannot be drawn between specific replies.
+export function groups(trace) {
+  const out = [];
+  for (const hop of trace.hops ?? []) {
+    const country = hop.country || null;
+    if (out.at(-1)?.country !== country) out.push({country, replies: []});
+    out.at(-1).replies.push(hop);
+  }
+  return out;
+}
+
+export function verdict(t) {
+  if (!t.reached) return 'Destination not confirmed · excluded';
+  if (!t.eligible) return 'Canadian endpoints not confirmed · excluded';
+  if (t.left_country) return 'Possible detour outside Canada';
+  if (!(t.hops ?? []).some(h => h.country)) return 'No public replies with a country label';
+  return 'No outside address identified';
+}
+
+export const routeKey = t => [t.measurement, t.probe].join('/');
+export const routeHash = (capture, t) => '#' + new URLSearchParams({capture, measurement:t.measurement, probe:t.probe});
+export const destination = t => t.target_label.replace(/ anchor \(.*\)$/, '');
+export function alternative(traces, t) {
+  const others = traces.filter(x => x.measurement === t.measurement && x.target === t.target && x.probe !== t.probe);
+  return others.find(x => x.eligible && x.left_country !== t.left_country) || others.find(x => x.eligible) || others[0];
+}

@@ -4,7 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>Canadian RIPE Atlas Traceroute Viewer · CoolCode</title>
+  <title>Does Canadian internet traffic leave Canada? · Atlas Canada</title>
+  <meta property="og:title" content="Follow a Canadian internet route">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="https://coolcode.ca/atlas-canada/">
+  <meta name="referrer" content="no-referrer">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
@@ -13,50 +17,67 @@
 <body data-tool-id="{{TOOL_ID}}">
   <a class="skip" href="#main">Skip to content</a>
   <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <p class="eyebrow">Boomerang routing · RIPE Atlas</p>
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
+  <main id="main" tabindex="-1">
+    <p class="eyebrow">{{TITLE}} · RIPE Atlas</p>
+    <h1>Does Canadian internet traffic leave Canada?</h1>
+    <p class="intro">A small device called a probe sends a test toward a server. Along the way, some routers reply with an internet address. We look up the country attached to each address. A US label between two Canadian ones suggests a possible detour. The labels cannot confirm where a router sits.</p>
+    <p>These are saved tests. Opening this page never tests your connection. <a href="routes/">See three routes explained</a> · <a href="#trace-title">Browse all tests</a></p>
+    <p class="muted">No account · No ads · <a href="https://coolcode.ca/about/#our-commitments">How CoolCode works</a></p>
 
-    <section aria-labelledby="capture-title">
-      <h2 id="capture-title">Capture</h2>
-      <div class="row">
-        <label for="capture">Capture date</label>
-        <select id="capture"></select>
+    <section id="walk" aria-labelledby="walk-title">
+      <h2 id="walk-title" tabindex="-1">Follow one test</h2>
+      <div id="examples" class="row">{{EXAMPLES}}</div>
+      <p id="route-status" role="status"></p>
+      <div id="journey" hidden>
+        <div id="route-card" aria-live="polite"></div>
+        <div id="evidence"></div>
+        <div class="actions" id="alternatives"></div>
+        <label for="route-select">Choose any test from this capture</label>
+        <select id="route-select"></select>
+        <p><a id="permalink">Link to this test</a> · <a href="#capture-title">Change date or see totals ↓</a></p>
       </div>
-      <p id="capture-info" class="muted" role="status" aria-live="polite">Loading captures…</p>
+    </section>
+    <section aria-labelledby="capture-title">
+      <h2 id="capture-title" tabindex="-1">How often did a possible detour show up?</h2>
+      <div class="row">
+        <label for="capture">Saved tests by date</label>
+        <select id="capture"></select>
+        <button id="latest" type="button">Newest tests</button>
+      </div>
+      <p id="capture-info" class="muted" role="status">Loading captures…</p>
       <div id="headline" class="headline" hidden>
-        <p><span id="headline-pct" class="big"></span> of eligible Canada-to-Canada routes have foreign-located hops.</p>
+        <p><span id="headline-pct" class="big"></span> <span id="ratio"></span></p>
+        <div id="breakdown"></div>
         <p id="headline-detail" class="muted"></p>
       </div>
-      <p id="empty" hidden>No captures yet. Run <strong>Atlas Canada · Collect</strong> from the Actions tab to take the first one.</p>
+      <p id="empty" hidden>No saved tests yet. <a href="routes/">Read the worked examples</a>.</p>
     </section>
-
     <section aria-labelledby="trend-title" id="trend-section" hidden>
-      <h2 id="trend-title">Over time</h2>
-      <div id="trend" class="trend" role="img" aria-label="Share of eligible routes with foreign-located hops in each capture"></div>
+      <h2 id="trend-title">Did the share change between tests?</h2>
+      <p>Each bar shows the share of qualifying tests with a possible detour, from 0 to 100%. Select a date to open its results. The probes and destinations can change between runs.</p>
+      <div id="trend" class="trend"></div>
     </section>
-
     <section aria-labelledby="network-title" id="network-section" hidden>
-      <h2 id="network-title">By the probe's network</h2>
-      <p>The network each probe is connected to, usually its ISP.</p>
-      <div class="table-wrap"><table id="networks"><thead><tr><th scope="col">Network</th><th scope="col">Traces</th><th scope="col">Foreign-located hops</th></tr></thead><tbody></tbody></table></div>
-      <h3>Networks with foreign-located addresses</h3>
+      <h2 id="network-title">Which networks did the tests start on?</h2>
+      <p>Choose a network to browse its tests. AS numbers identify networks. The percentage uses qualifying tests only.</p>
+      <div class="table-wrap"><table id="networks"><thead><tr><th scope="col">Network</th><th scope="col">Qualifying / total</th><th scope="col">Possible detours</th></tr></thead><tbody></tbody></table></div>
+      <h3>Networks seen at addresses labelled outside Canada</h3>
       <ul id="transit"></ul>
     </section>
 
     <section aria-labelledby="target-title" id="target-section" hidden>
-      <h2 id="target-title">By destination</h2>
-      <div class="table-wrap"><table id="targets"><thead><tr><th scope="col">Destination</th><th scope="col">Traces</th><th scope="col">Foreign-located hops</th><th scope="col">Atlas</th></tr></thead><tbody></tbody></table></div>
+      <h2 id="target-title">Where were the tests going?</h2>
+      <div class="table-wrap"><table id="targets"><thead><tr><th scope="col">Destination</th><th scope="col">Qualifying / total</th><th scope="col">Possible detours</th><th scope="col">Atlas</th></tr></thead><tbody></tbody></table></div>
     </section>
 
     <section aria-labelledby="trace-title" id="trace-section" hidden>
-      <h2 id="trace-title">Traceroutes</h2>
+      <h2 id="trace-title" tabindex="-1">Browse the saved tests</h2>
+      <p>A traceroute is one test. A hop is one step. The country codes below summarize located public replies in order, skipping gaps and merging repeated codes. Open a test to inspect the addresses.</p>
       <div class="row filters">
-        <label class="inline"><input type="checkbox" id="only-left" checked> Only eligible routes with foreign-located hops</label>
-        <label for="network-filter" class="visually-hidden">Probe network</label>
+        <label class="inline"><input type="checkbox" id="only-left" checked> Only qualifying tests with possible detours</label>
+        <label for="network-filter">Starting network</label>
         <select id="network-filter"><option value="">All probe networks</option></select>
-        <label for="target-filter" class="visually-hidden">Destination</label>
+        <label for="target-filter">Destination</label>
         <select id="target-filter"><option value="">All destinations</option></select>
       </div>
       <p id="trace-count" class="muted"></p>
@@ -65,7 +86,7 @@
 
     <section aria-labelledby="probe-title">
       <h2 id="probe-title">Probe status</h2>
-      <p>Look up any RIPE Atlas probe's connection status.</p>
+      <p>Optional. Looking up a probe sends its number to atlas.ripe.net for its current status.</p>
       <form id="probe-form" class="row">
         <label for="probe-input" class="visually-hidden">Probe number</label>
         <input id="probe-input" type="text" inputmode="numeric" autocomplete="off" placeholder="Probe number" maxlength="9">
@@ -75,8 +96,8 @@
       <dl id="probe-result" class="facts" hidden></dl>
     </section>
 
-    <aside aria-label="How to read this"><strong>How to read this.</strong> Each hop's country comes from IPinfo Lite geolocation and PeeringDB exchange-point prefixes. IP geolocation and exchange-prefix registration do not establish a router's physical location. They can overcount or undercount border crossings. A trace contributes to the percentage only if it reaches its destination and both endpoints are known Canadian. Unanswered or unlocated hops remain unknown. Hops show the first responding address per hop; alternate replies and reverse paths are not represented. <strong>What leaves your browser:</strong> the captures are static files on this site; a probe lookup sends the probe number to atlas.ripe.net.</aside>
-    <noscript><p>This tool needs JavaScript to show the captures.</p></noscript>
+    <aside aria-label="How to read this"><strong>How to read this.</strong> Each hop's country comes from IPinfo Lite geolocation and PeeringDB exchange-point prefixes. IP geolocation and exchange-prefix registration do not establish a router's physical location. They can overcount or undercount border crossings. A trace contributes to the percentage only if it reaches its destination and both endpoints are known Canadian. Unanswered or unlocated hops remain unknown. Hops show the first responding address per hop; alternate replies and reverse paths are not represented. <strong>Privacy.</strong> The captures are static files on this site. A probe lookup sends the probe number to atlas.ripe.net.</aside>
+    <noscript><p><a href="routes/">Read three saved routes without JavaScript</a>.</p></noscript>
   </main>
   <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. Measurements by <a href="https://atlas.ripe.net/">RIPE Atlas</a>; IP data by <a href="https://ipinfo.io/">IPinfo</a>; exchange points from <a href="https://www.peeringdb.com/">PeeringDB</a>. {{ISSUE_LINK}}</footer>
 </body>

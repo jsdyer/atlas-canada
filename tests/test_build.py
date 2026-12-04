@@ -48,6 +48,20 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(f'https://coolcode.ca/report/?tool={slug}' in page, enabled)
                 self.assertNotIn("{{", page)
 
+    def test_illustrated_examples_expand_and_match_the_saved_test(self):
+        path = self.root / "web/examples.json"
+        rows = json.loads(path.read_text())
+        rows.append(dict(rows[0], label="A fourth <example>"))
+        path.write_text(json.dumps(rows))
+        build(self.root)
+        guide = (self.root / "dist/routes/index.html").read_text()
+        self.assertIn("A fourth &lt;example&gt;", guide)
+        self.assertIn("https://coolcode.ca/atlas-canada/routes/", (self.root / "dist/sitemap.xml").read_text())
+        rows[-1]["probe"] = -1
+        path.write_text(json.dumps(rows))
+        with self.assertRaises(ValueError):
+            build(self.root)
+
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")
         with self.assertRaises(ValueError): metadata(self.root)

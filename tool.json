@@ -1,7 +1,7 @@
 {
   "id": "atlas-canada",
   "title": "Atlas Canada",
-  "description": "Inspect Canadian RIPE Atlas traceroutes and possible cross-border routes, with hop locations, network breakdowns and original measurements.",
+  "description": "Follow Canadian internet tests one step at a time. Compare routes to the same destination and see why some addresses appear outside Canada.",
   "category": "liminal-tools",
   "tags": [
     "ripe atlas",
@@ -9,7 +9,11 @@
     "boomerang routing",
     "canada",
     "bgp",
-    "sovereignty"
+    "sovereignty",
+    "internet routes",
+    "cross-border traffic",
+    "network paths",
+    "Canada to Canada"
   ],
   "icon": "route",
   "url": "/atlas-canada/",
@@ -20,5 +24,12 @@
     "mode": "snapshot",
     "detail": "Daily RIPE Atlas traceroutes from Canadian probes, with hop locations from IPinfo Lite and exchange points from PeeringDB.",
     "cadence": "Daily at 09:41 UTC"
-  }
+  },
+  "use_cases": [
+    {
+      "path": "routes/",
+      "title": "Read three Canadian internet routes, including a surprising Japan label"
+    }
+  ],
+  "project_sitemap": true
 }

@@ -1,7 +1,7 @@
-import { captureList, networkRows, targetRows, pathText, foreignNetworks, filterTraces, trend, parseProbeId, probeSummary, percent } from './model.mjs';
+import { captureList, networkRows, targetRows, pathText, foreignNetworks, filterTraces, asNames, alternative, groups, destination, routeKey, routeHash, verdict, parseProbeId, probeSummary, percent } from './model.mjs';
 
 const $ = selector => document.querySelector(selector);
-const SVG = 'http://www.w3.org/2000/svg';
+
 const TRACE_LIMIT = 200;
 let index = null;
 let capture = null;
@@ -23,36 +23,116 @@ function when(value) {
 
 const atlasLink = id => el('a', `#${id}`, { href: `https://atlas.ripe.net/measurements/${id}/`, rel: 'noreferrer' });
 
+const button = (label, action, cls = '') => {
+  const b = el('button', label, {type:'button', class:cls});
+  b.addEventListener('click', action);
+  return b;
+};
+const countryNames = new Intl.DisplayNames(['en-CA'], {type:'region'});
+const country = code => code && /^[A-Z]{2}$/.test(code) ? countryNames.of(code) : 'Unknown';
+const plural = (n, one, many = one + 's') => n + ' ' + (n === 1 ? one : many);
+function jump(id) {
+  $(id).focus({preventScroll:true});
+  $(id).scrollIntoView({block:'start'});
+}
 function renderTrend() {
-  const points = trend(index);
+  const points = captureList(index);
   $('#trend-section').hidden = points.length < 2;
-  if (points.length < 2) return;
-  const width = 640, height = 160, pad = 24;
-  const svg = document.createElementNS(SVG, 'svg');
-  const max = Math.max(10, ...points.map(p => p.pct));
-  const step = Math.min(36, (width - pad * 2) / points.length);
-  const used = Math.max(160, pad * 2 + step * points.length);
-  svg.setAttribute('viewBox', `0 0 ${used} ${height}`);
-  svg.style.maxWidth = `${used}px`;
-  points.forEach((point, i) => {
-    const h = ((height - pad * 2) * point.pct) / max;
-    const rect = document.createElementNS(SVG, 'rect');
-    rect.setAttribute('x', String(pad + i * step + step * 0.15));
-    rect.setAttribute('y', String(height - pad - h));
-    rect.setAttribute('width', String(Math.max(1, step * 0.7)));
-    rect.setAttribute('height', String(Math.max(h, 1)));
-    rect.setAttribute('class', point.id === capture?.id ? 'bar current' : 'bar');
-    const title = document.createElementNS(SVG, 'title');
-    title.textContent = `${when(point.at)}: ${point.pct}% (${point.leftCountry} of ${point.traces})`;
-    rect.append(title);
-    svg.append(rect);
+  const box = $('#trend');
+  box.replaceChildren();
+  for (const p of points) {
+    const pct = p.eligible ? percent(p.left_country, p.eligible) : null;
+    const b = button('', () => openDate(p, '#capture-title'), 'trend-row');
+    b.setAttribute('aria-pressed',p.id === capture.id);
+    const bar = el('span',null,{class:'track'});
+    const fill = el('span');
+    fill.style.width = (pct ?? 0) + '%';
+    bar.append(fill);
+    b.append(el('span',when(p.at)),bar,el('span',pct == null ? 'No qualifying tests' :
+      pct + '% · ' + p.left_country + ' of ' + p.eligible));
+    box.append(b);
+  }
+  const active = box.querySelector('[aria-pressed=true]');
+  if (active) box.scrollTop = active.offsetTop;
+}
+
+function routeTitle(t) {
+  return 'Probe ' + t.probe + ' → ' + destination(t);
+}
+function showRoute(t) {
+  const hash = routeHash(capture.id,t);
+  const card = $('#route-card');
+  $('#journey').hidden = false;
+  $('#route-select').value = routeKey(t);
+  $('#permalink').href = hash;
+  let note = '';
+  for (const a of document.querySelectorAll('#examples a')) {
+    if (a.hash === hash) {
+      note = a.dataset.note;
+      a.setAttribute('aria-current','true');
+    } else a.removeAttribute('aria-current');
+  }
+  const network = t.probe_asn ? 'AS' + t.probe_asn : 'Network unknown';
+  const name = asNames(capture)[String(t.probe_asn)];
+  const source = 'Starting network · '+[name,network].filter(Boolean).join(' · ');
+  card.replaceChildren(el('p',when(capture.at)+' · Saved internet test',{class:'eyebrow'}),
+    el('h3',routeTitle(t)),el('p',source),el('strong',verdict(t),{class:'verdict'}));
+  const bands = el('ol',null,{class:'bands','aria-label':'Consecutive public replies by country label'});
+  const parts = groups(t);
+  const evidence = $('#evidence');
+  function inspect(i) {
+    for (const [j,b] of [...bands.querySelectorAll('button')].entries()) {
+      b.setAttribute('aria-pressed',String(i === j));
+    }
+    evidence.replaceChildren();
+    if (!parts.length) return;
+    const group = parts[i];
+    evidence.append(el('h4','Group '+(i+1)+' · '+country(group.country)));
+    const list = el('ul',null,{class:'hops'});
+    for (const h of group.replies) {
+      list.append(el('li',[h.ip,h.asn,h.as_name,h.ix?.name].filter(Boolean).join(' · ')));
+    }
+    evidence.append(list,el('p','Network names identify address records. A country label can be wrong even when the address belongs to a known network.',{class:'muted'}));
+  }
+  parts.forEach((g,i) => {
+    const kind = g.country === 'CA' ? 'home' : g.country ? 'away' : 'unknown';
+    const b = button('', () => inspect(i),kind);
+    b.setAttribute('aria-controls','evidence');
+    b.append(el('strong',country(g.country)),el('span',plural(g.replies.length,'reply','replies')));
+    const li = el('li'); li.append(b); bands.append(li);
   });
-  const label = document.createElementNS(SVG, 'text');
-  label.setAttribute('x', String(pad));
-  label.setAttribute('y', '14');
-  label.textContent = `max ${max}%`;
-  svg.append(label);
-  $('#trend').replaceChildren(svg);
+  if (parts.length > 5) bands.classList.add('long');
+  if (parts.length) card.append(el('p','Country labels in reply order · Select a group to see its addresses below.',{class:'muted'}),bands);
+  else card.append(el('p','No public replies were saved.'));
+  const gaps = t.unanswered_hops == null ? 'Silent step count unavailable' :
+    plural(t.unanswered_hops,'unanswered step');
+  card.append(el('p',plural(t.hops.length,'public reply','public replies')+' · '+gaps+
+    ' · '+(t.unknown_hops ?? 'Unknown number of')+' unlocated public '+(t.unknown_hops===1?'reply':'replies'),
+    {class:'muted'}));
+  if (note) card.append(el('p',note,{class:'note'}));
+  card.append(el('small','Boxes show order only. Missing steps have no saved position. These labels cannot confirm a border crossing.'));
+  inspect(Math.max(0,parts.findIndex(g=>g.country && g.country!=='CA')));
+  const links = el('p');
+  links.append('RIPE Atlas measurement ',atlasLink(t.measurement),' · Find probe '+t.probe+' in the results.');
+  evidence.append(links);
+  const other = alternative(capture.traces,t);
+  const actions = $('#alternatives');
+  actions.replaceChildren();
+  if (other) actions.append(button('Same destination, try probe '+other.probe,()=>choose(other)));
+  if (capture.traces.length>1) actions.append(button('Next test →',()=>choose(capture.traces[(capture.traces.indexOf(t)+1)%capture.traces.length])));
+}
+
+function choose(t) {
+  const hash = routeHash(capture.id,t);
+  if (location.hash === hash) { showRoute(t); jump('#walk-title'); }
+  else location.hash = hash;
+}
+function browse(network,target) {
+  $('#only-left').checked = false;
+  $('#network-filter').value = network;
+  $('#target-filter').value = target;
+  renderTraces();
+  jump('#trace-title');
 }
 
 function fillSelect(select, options) {
@@ -73,15 +153,15 @@ function renderTraces() {
     const head = el('p');
     head.append(el('strong', `Probe ${trace.probe}`), ` (AS${trace.probe_asn ?? '?'}) → ${trace.target_label} · `, atlasLink(trace.measurement));
     const path = el('p', pathText(trace), { class: 'path' });
-    item.append(head, path);
+    item.append(head, path, button('Follow this test',()=>choose(trace)));
     const foreign = foreignNetworks(trace);
-    if (foreign.length) item.append(el('p', `Foreign networks: ${foreign.join(', ')}`, { class: 'muted' }));
-    if (trace.exchanges.length) item.append(el('p', `Exchange points: ${trace.exchanges.join(', ')}`, { class: 'muted' }));
-    if (!trace.reached) item.append(el('p', 'Destination did not reply to the last hop.', { class: 'muted' }));
+    if (foreign.length) item.append(el('p', `Networks at outside addresses · ${foreign.join(', ')}`, { class: 'muted' }));
+    if (trace.exchanges?.length) item.append(el('p', `Exchange points: ${trace.exchanges.join(', ')}`, { class: 'muted' }));
+    if (!trace.reached) item.append(el('p', 'The test did not confirm arrival.', { class: 'muted' }));
     if (trace.unanswered_hops) item.append(el('p', `${trace.unanswered_hops} unanswered hops.`, {class:'muted'}));
     if (!trace.eligible) item.append(el('p', 'Excluded from the percentage: incomplete route or endpoints not both known Canadian.', {class:'muted'}));
     const details = el('details');
-    details.append(el('summary', `${trace.hops.length} public hops`));
+    details.append(el('summary', `${trace.hops.length} public replies in order`));
     const hops = el('ol', null, { class: 'hops' });
     for (const hop of trace.hops) {
       hops.append(el('li', `${hop.ip}  ${hop.country ?? '??'}  ${hop.asn ?? ''} ${hop.as_name ?? ''}${hop.ix ? `  [${hop.ix.name}]` : ''}`));
@@ -97,7 +177,23 @@ function renderCapture() {
   $('#capture-info').textContent = `Capture taken ${when(capture.at)}: ${capture.targets.length} destinations, up to ${capture.settings.probes_per_target} ${capture.settings.probe_country} probes each, IPv${capture.settings.address_family} ${capture.settings.protocol}.`;
   $('#headline').hidden = false;
   $('#headline-pct').textContent = s.eligible ? `${percent(s.left_country, s.eligible)}%` : '—';
-  $('#headline-detail').textContent = `${s.left_country} of ${s.eligible ?? 0} eligible completed routes (${s.traces} total). ${s.with_unknown_hops} traces had unlocated public addresses; ${s.with_unanswered_hops ?? 'unknown number of'} traces had unanswered hops. Incomplete routes and unknown or non-Canadian endpoints are excluded. Geolocation can misplace routers; these are possible detours, not proof of a physical border crossing.${capture.geolocation ? '' : ' IPinfo geolocation was unavailable.'}`;
+  $('#ratio').textContent = s.eligible ? s.left_country+' of '+s.eligible+' qualifying tests had an address labelled outside Canada.' : 'No qualifying tests. There is no percentage for this date.';
+  const totals = $('#breakdown');
+  totals.replaceChildren();
+  for (const [cls,n,label] of [['away',s.left_country,'Possible detour'],['home',(s.eligible||0)-s.left_country,'No outside label seen'],['unknown',s.traces-(s.eligible||0),'Excluded']]) {
+    const line = el('div',null,{class:'total'});
+    const track = el('span',null,{class:'track'});
+    const fill = el('span',null,{class:cls});
+    fill.style.width = percent(n,s.traces)+'%';
+    track.append(fill);
+    line.append(el('span',label),track,el('strong',n));
+    totals.append(line);
+  }
+  $('#headline-detail').textContent = 'The bars split all '+s.traces+' tests. Only tests that reached their destination with both ends known to be Canadian qualify for the percentage. Each counts once. '+(s.with_unanswered_hops == null ? 'The unanswered count is unavailable.' : s.with_unanswered_hops+' tests had unanswered steps.')+' Tests with unlocated public addresses · '+s.with_unknown_hops+'. Missing replies can hide detours. Address lookups can suggest crossings that never happened. This sample cannot measure the share of all Canadian traffic.'+(capture.geolocation ? '' : ' IPinfo labels were unavailable.');
+  const select = $('#route-select');
+  select.replaceChildren(...capture.traces.map(t=>new Option(routeTitle(t)+' · '+verdict(t),routeKey(t))));
+  $('#only-left').checked = s.left_country > 0;
+  $('#network-filter').value = $('#target-filter').value = '';
 
   const networks = networkRows(capture);
   const nbody = $('#networks tbody');
@@ -105,7 +201,10 @@ function renderCapture() {
   for (const row of networks) {
     const tr = el('tr');
     nbody.append(tr);
-    tr.append(el('td', `${row.asn ?? 'Unknown'}${row.name ? ` ${row.name}` : ''}`), el('td', `${row.eligible} eligible / ${row.traces}`), el('td', row.pct == null ? '—' : `${row.leftCountry} (${row.pct}%)`));
+    const cell = el('td');
+    if (row.asn) cell.append(button([row.asn,row.name].filter(Boolean).join(' · '),()=>browse(row.asn,''),'link'));
+    else cell.textContent = 'Unknown';
+    tr.append(cell, el('td', `${row.eligible} eligible / ${row.traces}`), el('td', row.pct == null ? '—' : `${row.leftCountry} (${row.pct}%)`));
   }
   const transit = $('#transit');
   transit.replaceChildren();
@@ -119,7 +218,9 @@ function renderCapture() {
     const tr = el('tr');
     const link = el('td');
     link.append(atlasLink(row.measurement));
-    tr.append(el('td', row.label), el('td', `${row.eligible} eligible / ${row.traces}`), el('td', row.pct == null ? '—' : `${row.leftCountry} (${row.pct}%)`), link);
+    const cell = el('td');
+    cell.append(button(row.label,()=>browse('',row.target),'link'));
+    tr.append(cell, el('td', `${row.eligible} eligible / ${row.traces}`), el('td', row.pct == null ? '—' : `${row.leftCountry} (${row.pct}%)`), link);
     tbody.append(tr);
   }
   fillSelect($('#network-filter'), networks.filter(r => r.asn).map(r => [r.asn, `${r.asn}${r.name ? ` ${r.name}` : ''}`]));
@@ -129,17 +230,57 @@ function renderCapture() {
   renderTrend();
 }
 
-async function loadCapture(entry) {
+async function loadCapture(entry, requested, focus) {
   const current = ++captureLoad;
-  capture = null;
-  for (const id of ['#headline','#network-section','#target-section','#trace-section','#trend-section']) $(id).hidden = true;
-  $('#capture-info').textContent = `Loading ${when(entry.at)}…`;
-  const response = await fetch(`./data/${entry.file}`);
-  if (!response.ok) throw new Error(String(response.status));
-  const next = await response.json();
-  if (current !== captureLoad) return;
-  capture = next;
-  renderCapture();
+  $('#route-status').textContent = '';
+  try {
+    if (!entry) {
+      capture = null;
+      $('#capture').selectedIndex = -1;
+      for (const id of ['#headline','#network-section','#target-section','#trace-section','#trend-section']) $(id).hidden = true;
+      throw Error('This saved date is unavailable. Choose a date below.');
+    }
+    $('#capture').value = entry.id;
+    if (capture?.id !== entry.id) {
+      capture = null;
+      for (const id of ['#journey','#headline','#network-section','#target-section','#trace-section','#trend-section']) $(id).hidden = true;
+      $('#capture-info').textContent = 'Loading '+when(entry.at)+'…';
+      $('#route-status').textContent = 'Opening saved tests…';
+      const response = await fetch('./data/'+entry.file);
+      if (!response.ok) throw Error('That capture could not be loaded. Choose another date below.');
+      const next = await response.json();
+      if (current !== captureLoad) return;
+      capture = next;
+      renderCapture();
+    }
+    $('#journey').hidden = true;
+    const rows = capture.traces;
+    const t = requested ? rows.find(r=>routeKey(r)===requested) : rows.find(r=>r.left_country) || rows.find(r=>r.eligible) || rows[0];
+    if (!t) {
+      $('#route-status').textContent = requested ? 'That test is missing from this capture. Browse its tests below.' : 'No tests are available for this date.';
+      return;
+    }
+    showRoute(t);
+    $('#route-status').textContent = '';
+    if (focus) jump(focus);
+  } catch (error) {
+    if (current !== captureLoad) return;
+    $('#journey').hidden = true;
+    $('#route-status').textContent = error.message;
+    $('#capture-info').textContent = error.message;
+  }
+}
+function openDate(entry,focus) {
+  history.replaceState(null,'','#capture='+encodeURIComponent(entry.id));
+  loadCapture(entry,null,focus);
+}
+function readLink(focus) {
+  const params = new URLSearchParams(location.hash.slice(1));
+  const id = params.get('capture');
+  if (!id && location.hash) return;
+  const entry = id ? index.captures.find(c=>c.id===id) : captureList(index)[0];
+  const key = params.has('measurement') || params.has('probe') ? params.get('measurement')+'/'+params.get('probe') : null;
+  loadCapture(entry,key,focus);
 }
 
 async function lookupProbe(event) {
@@ -197,11 +338,23 @@ try {
     $('#empty').hidden = false;
     select.disabled = true;
   } else {
-    select.addEventListener('change', () => loadCapture(captures.find(c => c.id === select.value)).catch(() => {
-      $('#capture-info').textContent = 'That capture could not be loaded.';
-    }));
-    await loadCapture(captures[0]);
+    select.addEventListener('change', () => openDate(captures.find(c => c.id === select.value),'#walk-title'));
+    $('#latest').onclick = () => openDate(captures[0],'#walk-title');
+    $('#route-select').onchange = event => choose(capture.traces.find(t=>routeKey(t)===event.target.value));
+    window.addEventListener('hashchange', () => readLink('#walk-title'));
+    for (const id of ['capture-title','trace-title','main']) {
+      document.querySelector('a[href="#'+id+'"]').addEventListener('click',event=>{
+        event.preventDefault();
+        if (id === 'trace-title' && capture) browse('','');
+        else jump('#'+id);
+      });
+    }
+    $('#examples').addEventListener('click', event => {
+      if (event.target.hash === location.hash) { event.preventDefault(); readLink('#walk-title'); }
+    });
+    if (!new URLSearchParams(location.hash.slice(1)).has('capture')) await loadCapture(captures[0]);
+    else readLink('#walk-title');
   }
 } catch {
-  $('#capture-info').textContent = 'The captures could not be loaded.';
+  $('#capture-info').textContent = $('#route-status').textContent = 'The captures could not be loaded. Try the three explained routes above.';
 }

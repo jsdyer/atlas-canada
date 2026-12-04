@@ -2,22 +2,19 @@
 
 Daily RIPE Atlas traceroutes from Canadian probes, highlighting **possible
 cross-border paths** using hop geolocation and exchange-prefix records.
-Published at `coolcode.ca/atlas-canada/`. Geolocation is evidence to investigate,
-not proof of a router's physical location or a country's share of all traffic.
+Published at `coolcode.ca/atlas-canada/`. Geolocation can suggest a possible detour. It cannot prove a router’s physical location or a country’s share of all traffic.
 
 ## Using the tool
 
 <!-- coolcode:guide -->
-Choose a capture to inspect possible cross-border routes by probe network or destination. The percentage includes only completed traces with known Canadian endpoints; unanswered hops, unlocated addresses and excluded traces are shown separately. IPinfo geolocation and PeeringDB exchange prefixes can place a router in the wrong country, so the result can overcount or undercount real border crossings. Expand a route and follow its RIPE Atlas measurement link to inspect the evidence.
+Start with the US clue on the way to Beauharnois. Select the United States box to see four public replies, then try the same destination from another probe. Its replies all have Canadian labels, but eight steps were silent. The Japan example shows why an address alone cannot prove a border crossing.
 <!-- /coolcode:guide -->
 
-- **Capture date** chooses which daily run to show. The headline, tables and
-  traceroutes all belong to that capture; the date is shown under the selector.
-- **Over time** charts the detour share across every capture.
-- **Traceroutes** lists each path as a country sequence (`CA → US → CA`) with the
-  foreign networks and exchange points on it. Expand a trace to see every public hop.
-- **Probe status** looks up any probe on atlas.ripe.net. If `home_probe_id` is set
-  in `config.json`, it is filled in automatically.
+- Open the [worked examples](https://coolcode.ca/atlas-canada/routes/) without JavaScript, or choose a saved test on the home page. The boxes group consecutive saved public replies by address country. Their widths have no distance or time scale. Missing steps cannot be placed in sequence from this archive.
+- Select a country group to inspect its addresses and network names. Use the measurement number and probe ID to check the original RIPE Atlas evidence. **Link to this test** preserves the capture, measurement and probe in a URL fragment.
+- Choose another probe to the same server, advance through the capture, or use the starting network and destination tables to filter individual tests. Each table reports its own denominator. The archive chart opens any saved run, including runs without qualifying tests.
+- The percentage counts tests in this sample. A zero means no outside address label was observed among qualifying tests. No qualifying tests means the percentage is unavailable. Comparing runs requires checking changes in coverage.
+- The optional probe status lookup sends a probe number to RIPE Atlas. Browsing saved results runs locally and starts no measurements.
 
 ## How a capture works
 
@@ -57,7 +54,9 @@ traceroute results (about 90 with the defaults).
 
 ## Expand or customize
 
-All settings are in `config.json`:
+Edit `web/examples.json` to add an illustrated shortcut. Choose an archived capture ID, a measurement and a probe from its `traces` array. Supply a short label and a note that applies to that exact test. Run the offline build and browser tests below and push to main to publish the page, guide and sitemap. The build rejects missing or ambiguous examples. Review the notes if an archived classification changes.
+
+Collection settings are in `config.json`:
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
