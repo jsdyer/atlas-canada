@@ -109,12 +109,25 @@ function showRoute(t) {
   card.append(el('p',plural(t.hops.length,'public reply','public replies')+' · '+gaps+
     ' · '+(t.unknown_hops ?? 'Unknown number of')+' unlocated public '+(t.unknown_hops===1?'reply':'replies'),
     {class:'muted'}));
+  if (t.reached && t.eligible && t.left_country) {
+    card.append(el('p','A boomerang route leaves Canada on the way to another Canadian endpoint and comes back. This test fits the address pattern. The boxes are database guesses about reply addresses, so even several flags can come from one network.'));
+  }
   if (note) card.append(el('p',note,{class:'note'}));
+  const japan = t.hops.find(h=>h.ip==='184.104.196.66' && h.country==='JP');
+  if (japan) {
+    const warning = el('p', note && t.measurement===249185741 && t.probe===20733 ? '' :
+      'Why Japan? On December 6, 2026 the reverse name for '+japan.ip+' included yvr1, a Vancouver clue. Another test with this address helps explain why the Japan label is doubtful. ',{class:'note'});
+    warning.append(el('a','Check the router names and reply times for probe 20733 →',{href:'routes/#mississauga'}));
+    card.append(warning);
+  }
   card.append(el('small','Boxes show order only. Missing steps have no saved position. These labels cannot confirm a border crossing.'));
   inspect(Math.max(0,parts.findIndex(g=>g.country && g.country!=='CA')));
   const links = el('p');
-  links.append('RIPE Atlas measurement ',atlasLink(t.measurement),' · Find probe '+t.probe+' in the results.');
-  evidence.append(links);
+  links.append('RIPE Atlas measurement ',atlasLink(t.measurement),' · ',
+    el('a','Original hop numbers and times for probe '+t.probe+' (JSON)',{
+      href:'https://atlas.ripe.net/api/v2/measurements/'+encodeURIComponent(t.measurement)+'/results/?probe_ids='+encodeURIComponent(t.probe),
+      rel:'noreferrer'}));
+  card.append(links);
   const other = alternative(capture.traces,t);
   const actions = $('#alternatives');
   actions.replaceChildren();
@@ -356,5 +369,5 @@ try {
     else readLink('#walk-title');
   }
 } catch {
-  $('#capture-info').textContent = $('#route-status').textContent = 'The captures could not be loaded. Try the three explained routes above.';
+  $('#capture-info').textContent = $('#route-status').textContent = 'The captures could not be loaded. Try the explained routes above.';
 }

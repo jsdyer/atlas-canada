@@ -6,6 +6,42 @@ from urllib.parse import urlencode
 from xml.etree import ElementTree as ET
 
 
+def case(stage, t):
+    from statistics import median
+    study = json.loads((stage / 'mississauga.json').read_text())
+    rows = []
+    selected = [hop for hop in t['hops'] if hop.get('asn') == 'AS6939']
+    for row, saved in zip(study['rows'], selected, strict=True):
+        if row['ip'] != saved['ip']:
+            raise ValueError('Review Mississauga evidence against the saved path')
+        reverse = '.'.join(reversed(row['ip'].split('.')))
+        lookup = f'https://dns.google/resolve?name={reverse}.in-addr.arpa&amp;type=PTR'
+        times = ', '.join(str(x) for x in row['times'])
+        rows.append(f"""<li><strong>Hop {row['hop']} · {h(row['city'])}?</strong>
+            <br>Saved label {h(saved['country'])} · <a href="{lookup}">{h(row['ip'])}</a>
+            <br><code>{h(row['host'])}</code>
+            <br>Median {median(row['times']):.3f} ms
+            <small>({times} ms reported)</small></li>""")
+    raw = f"https://atlas.ripe.net/api/v2/measurements/{t['measurement']}/results/?probe_ids={t['probe']}"
+    return f"""<h3>Why Vancouver fits better than Japan</h3>
+    <p>The coloured boxes above use saved country labels for addresses. Hurricane Electric supplied six consecutive reply addresses.
+    Its router names suggest a trip through the US and back into Canada. The first two names both contain YVR, a Vancouver clue,
+    even though the database labelled one US and one Japan.</p>
+    <p>Read the middle part of the test below. Each linked address opens a fresh public reverse DNS lookup at Google.
+    Names were checked on {h(study['checked'])} and can change. The hop numbers and times come from the original measurement.</p>
+    <ol class="clues">{''.join(rows)}</ol>
+    <h3>Could the timing fit a Pacific crossing?</h3>
+    <p>The destination answered in {', '.join(str(x) for x in study['destinationTimes'])} ms
+    (median {median(study['destinationTimes']):.3f} ms). A Vancouver to Tokyo trip alone spans roughly 7,500 km one way.
+    Even a straight fibre path at about 200 km per millisecond would take about 75 ms to go there and back, before continuing across Canada.
+    The North American explanation fits the names and times much better.</p>
+    <p>Each time measures a separate round trip from the probe. Never add the rows. The jump after hop 7 does not locate a slow cable.
+    Routers can answer differently and replies can travel home by another path. Names may be stale or describe the other end of a link.
+    The likely US detour remains an inference. We kept the original labels visible so you can check the discrepancy.</p>
+    <p><a href="{raw}">Original RIPE Atlas result for this probe</a> · <a href="https://he.net/3d-map/">Hurricane Electric network map</a> ·
+    <a href="../mississauga.json">Saved name and timing evidence</a> · <a href="/packet-detour/#distance">Try the distance calculation</a></p>"""
+
+
 def cards(stage):
     shortcuts, examples = [], []
     available = {c["id"]: c["file"] for c in json.loads((stage / "data/index.json").read_text())["captures"]}
@@ -20,9 +56,11 @@ def cards(stage):
             kind = 'home' if country == 'CA' else 'away' if country else 'unknown'
             count = len(list(replies))
             blocks.append(f'<li class="{kind}"><strong>{h(country or "?")}</strong>{count} public {"reply" if count == 1 else "replies"}</li>')
-        examples.append(f'''<section><h2>{label}</h2>
+        study = item.get('study') == 'mississauga'
+        anchor = ' id="mississauga"' if study else ''
+        examples.append(f'''<section{anchor}><h2>{label}</h2>
         <p>Probe {int(t["probe"])} → {h(t["target_label"].split(" anchor (")[0])} · {h(capture["at"][:16].replace("T", " "))} UTC</p>
-        <ol class="bands">{"".join(blocks)}</ol><p>{note}</p>
+        <ol class="bands">{"".join(blocks)}</ol><p>{note}</p>{case(stage,t) if study else ""}
         <p><a href="../{fragment}">Follow these replies</a> · <a href="https://atlas.ripe.net/measurements/{int(t["measurement"])}/">RIPE Atlas measurement</a></p></section>''')
     return ''.join(shortcuts), ''.join(examples)
 
@@ -41,7 +79,7 @@ def publish(stage, tool, counter):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{intro}">
 <meta property="og:url" content="{base}routes/"><meta name="referrer" content="no-referrer">{counter}</head>
 <body data-tool-id="{tool['id']}"><header><a href="../">← Atlas Canada</a><a href="https://coolcode.ca/">CoolCode.ca</a></header>
-<main><p class="eyebrow">Three saved tests · RIPE Atlas</p><h1>{title}</h1><p class="intro">{intro}</p>
+<main><p class="eyebrow">Saved tests · RIPE Atlas</p><h1>{title}</h1><p class="intro">{intro}</p>
 <p>No account · No ads · <a href="https://coolcode.ca/about/#our-commitments">How CoolCode works</a></p>
 <h2>Read the replies from left to right</h2>
 <p>A probe is a device that sends test traffic. A traceroute asks routers along the way to reply. Each step is a hop.

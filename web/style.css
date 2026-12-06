@@ -117,3 +117,7 @@ button.link { min-height:2.6rem }
   .total .track,.trend-row .track { grid-column:1/-1; grid-row:2 }
   .filters { display:grid; grid-template-columns:minmax(0,1fr) }
 }
+.clues { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr)); gap:.8rem; }
+.clues li { border:1px solid currentColor; border-radius:.45rem; padding:.85rem; overflow-wrap:anywhere; }
+.clues small { display:block; }
+#mississauga { scroll-margin-top:1rem; }

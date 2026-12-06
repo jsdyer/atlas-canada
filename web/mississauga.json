@@ -1,0 +1,73 @@
+{
+  "checked": "December 6, 2026",
+  "rows": [
+    {
+      "hop": 7,
+      "ip": "184.104.193.53",
+      "host": "be47.core2.yvr2.he.net",
+      "city": "Vancouver",
+      "times": [
+        4.34,
+        4.045,
+        3.425
+      ]
+    },
+    {
+      "hop": 8,
+      "ip": "184.104.196.66",
+      "host": "be3.core2.yvr1.he.net",
+      "city": "Vancouver",
+      "times": [
+        54.252,
+        54.255,
+        55.518
+      ]
+    },
+    {
+      "hop": 9,
+      "ip": "184.104.196.221",
+      "host": "be6.core1.sea1.he.net",
+      "city": "Seattle",
+      "times": [
+        54.542,
+        55.086,
+        54.915
+      ]
+    },
+    {
+      "hop": 10,
+      "ip": "184.104.192.136",
+      "host": "be5.core1.msp1.he.net",
+      "city": "Minneapolis",
+      "times": [
+        54.401
+      ]
+    },
+    {
+      "hop": 11,
+      "ip": "72.52.92.162",
+      "host": "be1.core4.chi1.he.net",
+      "city": "Chicago",
+      "times": [
+        56.489,
+        53.614
+      ]
+    },
+    {
+      "hop": 12,
+      "ip": "184.104.192.75",
+      "host": "be7.core1.tor1.he.net",
+      "city": "Toronto",
+      "times": [
+        54.882,
+        55.742,
+        53.245
+      ]
+    }
+  ],
+  "destinationTimes": [
+    53.379,
+    53.716,
+    53.739
+  ]
+}

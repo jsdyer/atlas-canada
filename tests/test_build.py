@@ -56,6 +56,9 @@ class BuildTests(unittest.TestCase):
         build(self.root)
         guide = (self.root / "dist/routes/index.html").read_text()
         self.assertIn("A fourth &lt;example&gt;", guide)
+        self.assertIn('id="mississauga"', guide)
+        self.assertIn("be3.core2.yvr1.he.net", guide)
+        self.assertIn("53.716 ms", guide)
         self.assertIn("https://coolcode.ca/atlas-canada/routes/", (self.root / "dist/sitemap.xml").read_text())
         rows[-1]["probe"] = -1
         path.write_text(json.dumps(rows))

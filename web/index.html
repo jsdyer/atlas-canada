@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://coolcode.ca/atlas-canada/">
   <meta name="referrer" content="no-referrer">
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
+  <script type="module" src="./app.mjs?v=2"></script>
   {{VISIT_COUNTER}}
 <link rel="canonical" href="https://coolcode.ca/atlas-canada/">
 </head>
@@ -21,7 +21,7 @@
     <p class="eyebrow">{{TITLE}} · RIPE Atlas</p>
     <h1>Does Canadian internet traffic leave Canada?</h1>
     <p class="intro">A small device called a probe sends a test toward a server. Along the way, some routers reply with an internet address. We look up the country attached to each address. A US label between two Canadian ones suggests a possible detour. The labels cannot confirm where a router sits.</p>
-    <p>These are saved tests. Opening this page never tests your connection. <a href="routes/">See three routes explained</a> · <a href="#trace-title">Browse all tests</a></p>
+    <p>These are saved tests. Opening this page never tests your connection. <a href="routes/">See the routes explained</a> · <a href="#trace-title">Browse all tests</a></p>
     <p class="muted">No account · No ads · <a href="https://coolcode.ca/about/#our-commitments">How CoolCode works</a></p>
 
     <section id="walk" aria-labelledby="walk-title">
@@ -97,7 +97,7 @@
     </section>
 
     <aside aria-label="How to read this"><strong>How to read this.</strong> Each hop's country comes from IPinfo Lite geolocation and PeeringDB exchange-point prefixes. IP geolocation and exchange-prefix registration do not establish a router's physical location. They can overcount or undercount border crossings. A trace contributes to the percentage only if it reaches its destination and both endpoints are known Canadian. Unanswered or unlocated hops remain unknown. Hops show the first responding address per hop; alternate replies and reverse paths are not represented. <strong>Privacy.</strong> The captures are static files on this site. A probe lookup sends the probe number to atlas.ripe.net.</aside>
-    <noscript><p><a href="routes/">Read three saved routes without JavaScript</a>.</p></noscript>
+    <noscript><p><a href="routes/">Read saved routes without JavaScript</a>.</p></noscript>
   </main>
   <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. Measurements by <a href="https://atlas.ripe.net/">RIPE Atlas</a>; IP data by <a href="https://ipinfo.io/">IPinfo</a>; exchange points from <a href="https://www.peeringdb.com/">PeeringDB</a>. {{ISSUE_LINK}}</footer>
 </body>

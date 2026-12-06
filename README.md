@@ -7,7 +7,7 @@ Published at `coolcode.ca/atlas-canada/`. Geolocation can suggest a possible det
 ## Using the tool
 
 <!-- coolcode:guide -->
-Start with the US clue on the way to Beauharnois. Select the United States box to see four public replies, then try the same destination from another probe. Its replies all have Canadian labels, but eight steps were silent. The Japan example shows why an address alone cannot prove a border crossing.
+Start with the US clue on the way to Beauharnois. Select the United States box to see four public replies, then try the same destination from another probe. Its replies all have Canadian labels, but eight steps were silent. In the Mississauga example, compare the Japan label with the Vancouver router name and the 54 ms trip to the destination.
 <!-- /coolcode:guide -->
 
 - Open the [worked examples](https://coolcode.ca/atlas-canada/routes/) without JavaScript, or choose a saved test on the home page. The boxes group consecutive saved public replies by address country. Their widths have no distance or time scale. Missing steps cannot be placed in sequence from this archive.
@@ -15,6 +15,10 @@ Start with the US clue on the way to Beauharnois. Select the United States box t
 - Choose another probe to the same server, advance through the capture, or use the starting network and destination tables to filter individual tests. Each table reports its own denominator. The archive chart opens any saved run, including runs without qualifying tests.
 - The percentage counts tests in this sample. A zero means no outside address label was observed among qualifying tests. No qualifying tests means the percentage is unavailable. Comparing runs requires checking changes in coverage.
 - The optional probe status lookup sends a probe number to RIPE Atlas. Browsing saved results runs locally and starts no measurements.
+
+## Checking the Japan label
+
+The [Mississauga investigation](https://coolcode.ca/atlas-canada/routes/#mississauga) preserves the original IPinfo label. It compares that label with independent clues. For the pinned test, copy the public transit replies and final destination timings from [probe 20733](https://atlas.ripe.net/api/v2/measurements/249185741/results/?probe_ids=20733) into `web/mississauga.json`. Record the date and the public PTR answers with `dig -x ADDRESS +short`. Review the suggested city codes against the operator network map. Keep the historical snapshot dated, even when live DNS changes. The build checks saved reply order against the capture and derives medians from the recorded times. If changing the case, review the explanation, example shortcut and matching address notice. No extra live queries run in the browser.
 
 ## How a capture works
 
