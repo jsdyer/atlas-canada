@@ -90,6 +90,8 @@ Collect → Run workflow**. A successful run commits the capture and starts
 captures with different targets or probe counts sit side by side; each one
 records the settings it used.
 
+An interrupted measurement status or results download gets one retry after two seconds. The collector uses the original measurement ID and never repeats the creation request. A failed or malformed results response stops publication. A successful response containing an empty list still counts as a target with no results.
+
 **Schedule:** `.github/workflows/collect.yml` runs daily at 09:41 UTC
 (`41 9 * * *`). `.github/workflows/schedule-guard.yml` keeps the schedule enabled
 in this public repository. Also register `collect.yml` with the independent

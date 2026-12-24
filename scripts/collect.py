@@ -11,6 +11,7 @@ from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
+from http.client import IncompleteRead
 import ipaddress
 import json
 import os
@@ -138,13 +139,34 @@ def create_measurements(net, key, config, targets) -> list[int]:
     return ids
 
 
+def measurement_read(net, mid, *, key=None, sleep=time.sleep, deadline=None, clock=time.monotonic):
+    """Retry an interrupted GET once, never the POST that created the measurements."""
+    url = f"{ATLAS}/measurements/{mid}/"
+    headers = None
+    if key is not None:
+        url += "results/?format=json"
+        headers = {"Authorization": f"Key {key}"}
+    try:
+        return net.json(url, headers)
+    except (TimeoutError, ConnectionResetError, IncompleteRead, urllib.error.URLError) as exc:
+        if isinstance(exc, urllib.error.URLError) and not isinstance(exc.reason, (TimeoutError, ConnectionResetError)):
+            raise
+        if deadline is not None and clock() + 2 >= deadline:
+            return None, None  # Use the normal end-of-poll results check.
+        print(f"Interrupted read for existing measurement {mid}. Retrying once.")
+        sleep(2)
+        return net.json(url, headers)
+
+
 def wait_for(net, ids, config, sleep=time.sleep, clock=time.monotonic) -> dict:
     deadline = clock() + config["max_wait_minutes"] * 60
     statuses = {}
     pending = set(ids)
     while pending:
         for mid in sorted(pending):
-            status, data = net.json(f"{ATLAS}/measurements/{mid}/")
+            if clock() >= deadline:
+                return statuses
+            status, data = measurement_read(net, mid, sleep=sleep, deadline=deadline, clock=clock)
             if status == 200 and isinstance(data, dict):
                 state = data.get("status", {})
                 statuses[mid] = state.get("name")
@@ -152,7 +174,7 @@ def wait_for(net, ids, config, sleep=time.sleep, clock=time.monotonic) -> dict:
                     pending.discard(mid)
         if not pending or clock() >= deadline:
             break
-        sleep(config["poll_seconds"])
+        sleep(min(config["poll_seconds"], max(0, deadline - clock())))
     return statuses
 
 
@@ -331,8 +353,9 @@ def run(root: Path, net, env: dict, now: dt.datetime | None = None, sleep=time.s
     statuses = wait_for(net, ids, config, sleep, clock)
     results_by_target = []
     for target, mid in zip(targets, ids):
-        status, data = net.json(f"{ATLAS}/measurements/{mid}/results/?format=json", {"Authorization": f"Key {key}"})
-        results = data if status == 200 and isinstance(data, list) else []
+        status, results = measurement_read(net, mid, key=key, sleep=sleep)
+        if status != 200 or not isinstance(results, list):
+            raise OSError(f"Could not read results for measurement {mid} (HTTP {status})")
         results_by_target.append((target, mid, results))
         print(f"{mid}: {statuses.get(mid)} · {len(results)} results · {target['label']}")
     all_results = [r for _, _, results in results_by_target for r in results]
@@ -375,5 +398,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, OSError) as exc:
+    except (ValueError, OSError, IncompleteRead) as exc:
         raise SystemExit(f"Collection failed: {exc}")

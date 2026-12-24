@@ -4,6 +4,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest.mock import Mock
 import datetime as dt
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -142,6 +143,55 @@ class CollectTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "no traces"):
             self.run_once(FakeNet({}))
         self.assertFalse((self.root / "web/data/index.json").exists())
+
+    def test_interrupted_reads_repeat_only_the_existing_status_and_results_gets(self):
+        net = FakeNet({100: [DOMESTIC], 101: [BOOMERANG]})
+        send = net.json
+        failures = {f"{ATLAS}/measurements/100/": TimeoutError(),
+                    f"{ATLAS}/measurements/101/results/?format=json": collect.IncompleteRead(b"[")}
+
+        def interrupted(url, *args, **kwargs):
+            if url in failures:
+                raise failures.pop(url)
+            return send(url, *args, **kwargs)
+
+        net.json = Mock(side_effect=interrupted)
+        self.assertEqual(self.run_once(net)["traces"], 2)
+        self.assertFalse(failures)
+        self.assertEqual(len(net.posts), 1)
+        for path in ("100/", "101/results/?format=json"):
+            calls = [c for c in net.json.call_args_list if c.args[0].endswith("/measurements/" + path)]
+            self.assertGreaterEqual(len(calls), 2)
+            self.assertEqual(calls[0], calls[1])
+
+    def test_retry_limit_deadline_and_no_replay_of_creations(self):
+        net = Mock()
+        net.json.side_effect = TimeoutError()
+        sleep = Mock()
+        with self.assertRaises(TimeoutError):
+            collect.measurement_read(net, 100, key="test", sleep=sleep)
+        self.assertEqual(net.json.call_count, 2)
+        sleep.assert_called_once_with(2)
+        net.reset_mock()
+        self.assertEqual(collect.measurement_read(net, 100, sleep=sleep, deadline=5, clock=lambda: 4), (None, None))
+        net.json.assert_called_once()
+        net.reset_mock()
+        with self.assertRaises(TimeoutError):
+            collect.create_measurements(net, "k", self.config, [])
+        net.json.assert_called_once()
+        self.assertEqual(net.json.call_args.args[2], "POST")
+
+    def test_invalid_result_does_not_turn_into_an_empty_target(self):
+        for bad in [(429, None), (403, None), (200, {})]:
+            net = FakeNet({100: [DOMESTIC]})
+            send = net.json
+            def invalid(url, *args, **kwargs):
+                return bad if "/101/results/" in url else send(url, *args, **kwargs)
+            net.json = Mock(side_effect=invalid)
+            with self.assertRaisesRegex(OSError, "results for measurement 101"):
+                self.run_once(net)
+            self.assertEqual(sum("/101/results/" in c.args[0] for c in net.json.call_args_list), 1)
+            self.assertFalse((self.root / "web/data/index.json").exists())
 
     def test_requires_atlas_key(self):
         with self.assertRaisesRegex(ValueError, "RIPE_ATLAS_KEY"):
