@@ -629,6 +629,16 @@
    "left_country": 13,
    "targets": 9,
    "traces": 81
+  },
+  {
+   "at": "2026-12-27T16:37:14Z",
+   "eligible": 80,
+   "file": "runs/2026-12-27T1637Z.json",
+   "geolocation": "ipinfo-lite",
+   "id": "2026-12-27T1637Z",
+   "left_country": 25,
+   "targets": 9,
+   "traces": 90
   }
  ],
  "home_probe_id": null,
