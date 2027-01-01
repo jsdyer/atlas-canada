@@ -1,0 +1,6824 @@
+{
+ "at": "2027-01-01T17:42:38Z",
+ "classification_version": 2,
+ "exchange_prefixes": 2675,
+ "geolocation": "ipinfo-lite",
+ "id": "2027-01-01T1742Z",
+ "schema": 1,
+ "settings": {
+  "address_family": 4,
+  "probe_country": "CA",
+  "probes_per_target": 10,
+  "protocol": "ICMP"
+ },
+ "summary": {
+  "by_probe_network": {
+   "11260": {
+    "eligible": 7,
+    "left_country": 1,
+    "traces": 9
+   },
+   "14007": {
+    "eligible": 7,
+    "left_country": 2,
+    "traces": 9
+   },
+   "21804": {
+    "eligible": 7,
+    "left_country": 4,
+    "traces": 9
+   },
+   "21949": {
+    "eligible": 7,
+    "left_country": 1,
+    "traces": 9
+   },
+   "395965": {
+    "eligible": 7,
+    "left_country": 0,
+    "traces": 9
+   },
+   "399016": {
+    "eligible": 7,
+    "left_country": 6,
+    "traces": 9
+   },
+   "6327": {
+    "eligible": 7,
+    "left_country": 3,
+    "traces": 9
+   },
+   "63318": {
+    "eligible": 7,
+    "left_country": 7,
+    "traces": 9
+   },
+   "852": {
+    "eligible": 7,
+    "left_country": 0,
+    "traces": 9
+   }
+  },
+  "eligible": 63,
+  "foreign_transit": [
+   {
+    "as_name": "Hurricane Electric LLC",
+    "asn": "AS6939",
+    "traces": 7
+   },
+   {
+    "as_name": "Cogent Communications, LLC",
+    "asn": "AS174",
+    "traces": 6
+   },
+   {
+    "as_name": "Zayo Bandwidth",
+    "asn": "AS6461",
+    "traces": 6
+   },
+   {
+    "as_name": "Twin City VoIP, Inc.",
+    "asn": "AS32621",
+    "traces": 4
+   },
+   {
+    "as_name": "OVH SAS",
+    "asn": "AS16276",
+    "traces": 3
+   },
+   {
+    "as_name": "Shaw Communications",
+    "asn": "AS6327",
+    "traces": 3
+   },
+   {
+    "as_name": "Infotec Manitoba",
+    "asn": "AS63318",
+    "traces": 3
+   },
+   {
+    "as_name": "Arelion Sweden AB",
+    "asn": "AS1299",
+    "traces": 2
+   },
+   {
+    "as_name": "Beanfield Technologies Inc.",
+    "asn": "AS21949",
+    "traces": 1
+   },
+   {
+    "as_name": "GTT Communications Inc.",
+    "asn": "AS3257",
+    "traces": 1
+   }
+  ],
+  "left_country": 24,
+  "reached": 63,
+  "traces": 81,
+  "with_unanswered_hops": 66,
+  "with_unknown_hops": 0
+ },
+ "targets": [
+  {
+   "asn": 16276,
+   "city": "Beauharnois",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "measurement": 262535658,
+   "status": "Stopped",
+   "target": "54.39.185.31"
+  },
+  {
+   "asn": 1403,
+   "city": "Longueuil",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "measurement": 262535659,
+   "status": "Stopped",
+   "target": "172.93.18.42"
+  },
+  {
+   "asn": 32018,
+   "city": "Mississauga",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "measurement": 262535660,
+   "status": "Stopped",
+   "target": "23.149.176.126"
+  },
+  {
+   "asn": 852,
+   "city": "Montreal",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "measurement": 262535661,
+   "status": "Stopped",
+   "target": "206.162.189.131"
+  },
+  {
+   "asn": 399580,
+   "city": "Saskatoon",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "measurement": 262535662,
+   "status": "Stopped",
+   "target": "209.209.88.60"
+  },
+  {
+   "asn": 401167,
+   "city": "Stratford, Ontario",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "measurement": 262535663,
+   "status": "Stopped",
+   "target": "23.182.72.8"
+  },
+  {
+   "asn": 20473,
+   "city": "Toronto",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "measurement": 262535664,
+   "status": "Stopped",
+   "target": "149.248.50.86"
+  },
+  {
+   "asn": 394256,
+   "city": "Vancouver",
+   "country": "CA",
+   "kind": "anchor",
+   "label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "measurement": 262535665,
+   "status": "Stopped",
+   "target": "192.30.89.87"
+  },
+  {
+   "asn": null,
+   "city": null,
+   "country": null,
+   "kind": "extra",
+   "label": "Government of Canada (canada.ca)",
+   "measurement": 262535666,
+   "status": "Stopped",
+   "target": "canada.ca"
+  }
+ ],
+ "traces": [
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "38.88.253.146"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535658,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 5,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.18.58"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "216.200.110.183"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "US",
+     "ip": "148.113.188.54"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "192.99.146.140"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535658,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 8,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.73"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.4.253"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.123.248"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.79.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.78.187"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.33.93"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.91.49"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "142.44.208.2"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "142.44.208.173"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535658,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 8,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "154.11.15.194"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "148.113.188.38"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "192.99.146.141"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "192.99.146.140"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535658,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 13,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.161"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.249.158.81"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "207.245.207.137"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "192.99.146.163"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535658,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 9,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.208"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "192.69.76.182"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "205.215.193.25"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "US",
+     "ip": "192.99.146.231"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "198.27.73.206"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535658,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 8,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.244.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.45"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.20.162"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.103.161"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "142.44.208.2"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "142.44.208.173"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535658,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 10,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "FR",
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "FR"
+   ],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.22"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "FR",
+     "ip": "178.32.135.84"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "192.99.146.48"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535658,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 8,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "54.39.185.31",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.75"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "207.66.123.58"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "207.66.123.235"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "192.99.146.163"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "149.56.53.81"
+    },
+    {
+     "as_name": "OVH SAS",
+     "asn": "AS16276",
+     "country": "CA",
+     "ip": "54.39.185.31"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535658,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "54.39.185.31",
+   "target_label": "Beauharnois anchor (ca-bha-as16276.anchors.atlas.ripe.net)",
+   "unanswered_hops": 9,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.51"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.248",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.220"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.201"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.18.58"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "208.184.12.15"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "US",
+     "ip": "62.115.132.156"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "US",
+     "ip": "62.115.136.118"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "CA",
+     "ip": "62.115.141.111"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "CA",
+     "ip": "213.248.98.43"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "184.150.180.11"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.249.34"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.249.43"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535659,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.73"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.4.253"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.123.250"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.79.66"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.197"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.123.127"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.90.33"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "184.150.168.95"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.249.59"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 5,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.165"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "208.184.12.63"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "CA",
+     "ip": "62.115.137.101"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "184.150.180.11"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.249.34"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.249.43"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 3,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.208"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "192.69.76.182"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "205.215.193.25"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "216.66.79.221"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "72.52.92.162"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.248",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.220"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.201"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535659,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.244.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.45"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.20.162"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.103.161"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "184.150.168.95"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.249.59"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 3,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.22"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.66.110"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.248",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.220"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.201"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "172.93.18.42",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.77"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "192.69.1.47"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.248",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.220"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "96.127.240.201"
+    },
+    {
+     "as_name": "EBOX",
+     "asn": "AS1403",
+     "country": "CA",
+     "ip": "172.93.18.42"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535659,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "172.93.18.42",
+   "target_label": "Longueuil anchor (ca-lon-as1403.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.11"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.51"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.17",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535660,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.18.58"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "154.54.164.25"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.94.74"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.82.242"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "38.88.241.210"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535660,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX",
+    "VANIX"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.67"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.41.104.27",
+     "ix": {
+      "city": "Vancouver",
+      "country": "CA",
+      "name": "VANIX"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.196.66"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.196.221"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.17",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535660,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "YYCIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "75.152.184.26"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.126.225.20",
+     "ix": {
+      "city": "Calgary",
+      "country": "CA",
+      "name": "YYCIX"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.105.64.101"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535660,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 5,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.161"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.249.158.81"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.82.242"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "38.88.241.210"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535660,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "MICE",
+    "TorIX"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "US",
+     "ip": "66.85.252.246"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.108.255.52",
+     "ix": {
+      "city": "Minneapolis, MN",
+      "country": "US",
+      "name": "MICE"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "72.52.92.162"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.17",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535660,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.245.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.37"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.7.233"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535660,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.73.145"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "US",
+     "ip": "66.163.75.134"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.105.58.126"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.105.81.150"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.17",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535660,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.149.176.126",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.77"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "192.69.1.47"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.17",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "23.176.0.137"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "38.23.192.97"
+    },
+    {
+     "as_name": "System Lifeline Inc.",
+     "asn": "AS394367",
+     "country": "CA",
+     "ip": "205.207.142.10"
+    },
+    {
+     "as_name": "GET RACKED",
+     "asn": "AS32018",
+     "country": "CA",
+     "ip": "23.149.176.126"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535660,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "23.149.176.126",
+   "target_label": "Mississauga anchor (ca-mis-as32018.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.0.17"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "US",
+     "ip": "66.163.65.18"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "US",
+     "ip": "66.163.65.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.65.5"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.200.101"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.207.215"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535661,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.26.108"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.23.116"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.31.159"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.30.198"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.21.31"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.203"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.19.149"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.19.109"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "208.184.12.131"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.207.215"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535661,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.72"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.131.186"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.207.215"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535661,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535661,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 5,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.165"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "208.184.12.133"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.207.212"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535661,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.208"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "192.69.76.182"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "205.215.193.25"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "216.66.79.221"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "72.52.92.162"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.126",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535661,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.245.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.37"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.235.60.41"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.20.162"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.215.101.150"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535661,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.22"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.66.110"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.200.101"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.207.215"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535661,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "206.162.189.131",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.77"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "192.69.1.47"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.126",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "173.182.207.212"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "206.162.189.131"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535661,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "206.162.189.131",
+   "target_label": "Montreal anchor (ca-mtr-as852.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "SIX Seattle"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "38.88.253.146"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.81.80.40",
+     "ix": {
+      "city": "Seattle",
+      "country": "US",
+      "name": "SIX Seattle"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.196.222"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.137"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.70"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.105.246.202"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535662,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.23.228"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "128.177.15.227"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.177"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.168"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "104.246.173.34"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "VANIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.67"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.41.104.10",
+     "ix": {
+      "city": "Vancouver",
+      "country": "CA",
+      "name": "VANIX"
+     }
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.180"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.177"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.168"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "104.246.173.34"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "YYCIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "75.152.184.24"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.126.225.20",
+     "ix": {
+      "city": "Calgary",
+      "country": "CA",
+      "name": "YYCIX"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.93"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.105.246.202"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 5,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.161"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.30.94"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.23.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.26.71"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "128.177.110.223"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.153.8"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.189"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.165"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "104.246.173.34"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "MICE"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "US",
+     "ip": "66.85.252.246"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.108.255.52",
+     "ix": {
+      "city": "Minneapolis, MN",
+      "country": "US",
+      "name": "MICE"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.70"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535662,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.245.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.37"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.7.233"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.67",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.153.8"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.189"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.165"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "104.246.173.34"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.73.145"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.63.178"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.141.14.226"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "209.209.88.60",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.75"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "207.66.123.58"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.67",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.153.8"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.189"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "206.248.155.165"
+    },
+    {
+     "as_name": "TekSavvy Solutions, Inc.",
+     "asn": "AS5645",
+     "country": "CA",
+     "ip": "104.246.173.34"
+    },
+    {
+     "as_name": "Radish Networks",
+     "asn": "AS399580",
+     "country": "CA",
+     "ip": "209.209.88.60"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535662,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "209.209.88.60",
+   "target_label": "Saskatoon anchor (ca-sak-as399580.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.51"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.77",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "208.184.12.129"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.193.44"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.105.65.48"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 8,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [
+    "VANIX"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.67"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.41.104.27",
+     "ix": {
+      "city": "Vancouver",
+      "country": "CA",
+      "name": "VANIX"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.189.150"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.193.44"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "72.52.92.162"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 7,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [
+    "YYCIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "75.152.184.26"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.126.225.20",
+     "ix": {
+      "city": "Calgary",
+      "country": "CA",
+      "name": "YYCIX"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.105.64.101"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 10,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.165"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.249.158.81"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.30.94"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.203"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.19.149"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.21.18"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.22.15"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "216.66.41.244"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.199.210"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 7,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [
+    "MICE"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "US",
+     "ip": "66.85.252.246"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.108.255.52",
+     "ix": {
+      "city": "Minneapolis, MN",
+      "country": "US",
+      "name": "MICE"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "72.52.92.162"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.245.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.37"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.7.233"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 7,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.73.145"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "US",
+     "ip": "66.163.75.134"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.105.58.126"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.105.81.150"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.192.75"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.87"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "209.51.164.42"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "23.182.72.8",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.77"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "192.69.1.47"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.77",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.192.197"
+    },
+    {
+     "as_name": "Mornington",
+     "asn": "AS29953",
+     "country": "CA",
+     "ip": "69.41.195.58"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "207.66.123.237"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535663,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "23.182.72.8",
+   "target_label": "Stratford, Ontario anchor (ca-str-as401167.anchors.atlas.ripe.net)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.11"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.51"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.117",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535664,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.18.58"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "208.184.12.15"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "US",
+     "ip": "62.115.132.154"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "CA",
+     "ip": "62.115.136.247"
+    },
+    {
+     "as_name": "Arelion Sweden AB",
+     "asn": "AS1299",
+     "country": "CA",
+     "ip": "62.115.168.57"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535664,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 3,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.73"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.4.253"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.123.248"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.77.23"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.76.155"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "154.54.164.25"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.94.74"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.92.218"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.24.101.54"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "38.32.156.183"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535664,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 4,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535664,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 5,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.161"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.249.158.81"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "208.184.12.63"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535664,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 4,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.208"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "192.69.76.182"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "205.215.193.25"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "38.88.189.57"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "154.54.7.229"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "154.54.7.130"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.31.234"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.92.218"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.24.101.54"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "38.32.156.183"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535664,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.244.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.45"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.20.217"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.20.245"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535664,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 3,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.73.145"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "US",
+     "ip": "66.163.75.134"
+    },
+    {
+     "as_name": "GTT Communications Inc.",
+     "asn": "AS3257",
+     "country": "US",
+     "ip": "209.120.141.213"
+    },
+    {
+     "as_name": "GTT Communications Inc.",
+     "asn": "AS3257",
+     "country": "US",
+     "ip": "141.136.106.30"
+    },
+    {
+     "as_name": "GTT Communications Inc.",
+     "asn": "AS3257",
+     "country": "CA",
+     "ip": "98.124.179.74"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535664,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "149.248.50.86",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "TorIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.75"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "207.66.123.58"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "72.15.49.64"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.34.31",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.108.35.117",
+     "ix": {
+      "city": "Toronto",
+      "country": "CA",
+      "name": "TorIX"
+     }
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.49.48"
+    },
+    {
+     "as_name": "The Constant Company, LLC",
+     "asn": "AS20473",
+     "country": "CA",
+     "ip": "149.248.50.86"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535664,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "149.248.50.86",
+   "target_label": "Toronto anchor (ca-tor-as20473.anchors.atlas.ripe.net)",
+   "unanswered_hops": 3,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "SIX Seattle"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "US",
+     "ip": "38.88.253.146"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.81.81.120",
+     "ix": {
+      "city": "Seattle",
+      "country": "US",
+      "name": "SIX Seattle"
+     }
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535665,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.18.58"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.1.6"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "38.32.234.155"
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535665,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "VANIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.67"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.41.104.78",
+     "ix": {
+      "city": "Vancouver",
+      "country": "CA",
+      "name": "VANIX"
+     }
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535665,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "YYCIX"
+   ],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "75.152.184.24"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "206.126.225.20",
+     "ix": {
+      "city": "Calgary",
+      "country": "CA",
+      "name": "YYCIX"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.136"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.196.67"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "154.11.6.235"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "66.220.22.130"
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535665,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 3,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.161"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.249.158.81"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.165.106"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "154.54.5.193"
+    },
+    {
+     "as_name": "Cogent Communications, LLC",
+     "asn": "AS174",
+     "country": "CA",
+     "ip": "38.32.234.154"
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535665,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "MICE"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "US",
+     "ip": "66.85.252.246"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.108.255.52",
+     "ix": {
+      "city": "Minneapolis, MN",
+      "country": "US",
+      "name": "MICE"
+     }
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.192.137"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.193.45"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.151"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.193.52"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "66.220.22.130"
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535665,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.245.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.37"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.7.233"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.105.222.98"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.189.136"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "184.104.196.67"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "US",
+     "ip": "184.104.193.52"
+    },
+    {
+     "as_name": "Hurricane Electric LLC",
+     "asn": "AS6939",
+     "country": "CA",
+     "ip": "66.220.22.130"
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535665,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 2,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.57"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.72.70"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "208.98.202.2"
+    },
+    {
+     "as_name": "Astute Internet",
+     "asn": "AS54527",
+     "country": "CA",
+     "ip": "135.84.176.139"
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535665,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 1,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "192.30.89.87",
+   "dst_country": "CA",
+   "eligible": true,
+   "exchanges": [
+    "SIX Seattle"
+   ],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.75"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "65.97.35.149"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "65.97.35.113"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "US",
+     "ip": "65.97.35.91"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "US",
+     "ip": "199.45.144.5"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "US",
+     "ip": "206.81.81.120",
+     "ix": {
+      "city": "Seattle",
+      "country": "US",
+      "name": "SIX Seattle"
+     }
+    },
+    {
+     "as_name": "Tech Futures Interactive Inc.",
+     "asn": "AS394256",
+     "country": "CA",
+     "ip": "192.30.89.87"
+    }
+   ],
+   "left_country": true,
+   "measurement": 262535665,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": true,
+   "src_country": "CA",
+   "target": "192.30.89.87",
+   "target_label": "Vancouver anchor (ca-van-as394256.anchors.atlas.ripe.net)",
+   "unanswered_hops": 0,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.61.117"
+    },
+    {
+     "as_name": "Access Communications  Co-operative Limited",
+     "asn": "AS21804",
+     "country": "CA",
+     "ip": "24.72.3.12"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.0.17"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.62"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.73.146"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.22"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "184.150.169.144"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.156"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.125.169"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.152"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.51.150"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.167"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 1013789,
+   "probe_asn": 21804,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 7,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Canadian Fiber Optics Corp.",
+     "asn": "AS399016",
+     "country": "CA",
+     "ip": "64.227.208.32"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.133.5.41"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.31.46"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.211"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.18.22"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.18.58"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "208.184.12.169"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.126.83"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.79.60"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.51.160"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.169"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 1013930,
+   "probe_asn": 399016,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 9,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "192.234.199.185"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.101"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.97"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.62"
+    },
+    {
+     "as_name": "Skyway West",
+     "asn": "AS14007",
+     "country": "CA",
+     "ip": "216.251.132.73"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.4.253"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.123.250"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.79.66"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.51.156"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.169"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 1016118,
+   "probe_asn": 14007,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "154.11.6.196"
+    },
+    {
+     "as_name": "TELUS Communications Inc.",
+     "asn": "AS852",
+     "country": "CA",
+     "ip": "154.11.2.178"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 1016684,
+   "probe_asn": 852,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 9,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US",
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "69.194.43.25"
+    },
+    {
+     "as_name": "Carrytel",
+     "asn": "AS395965",
+     "country": "CA",
+     "ip": "170.52.124.161"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "209.249.158.81"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "CA",
+     "ip": "64.125.30.94"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.21.244"
+    },
+    {
+     "as_name": "Zayo Bandwidth",
+     "asn": "AS6461",
+     "country": "US",
+     "ip": "64.125.23.155"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "US",
+     "ip": "184.150.181.80"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.104"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.123.126"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.196"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.51.156"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.169"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 1018431,
+   "probe_asn": 395965,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 9,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA",
+    "US"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [
+    "US"
+   ],
+   "hops": [
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.33"
+    },
+    {
+     "as_name": "Infotec Manitoba",
+     "asn": "AS63318",
+     "country": "CA",
+     "ip": "66.85.252.208"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "192.69.76.182"
+    },
+    {
+     "as_name": "Twin City VoIP, Inc.",
+     "asn": "AS32621",
+     "country": "US",
+     "ip": "205.215.193.17"
+    },
+    {
+     "as_name": "Level 3 Parent, LLC",
+     "asn": "AS3356",
+     "country": "US",
+     "ip": "4.1.187.41"
+    },
+    {
+     "as_name": "Level 3 Parent, LLC",
+     "asn": "AS3356",
+     "country": "US",
+     "ip": "4.69.142.174"
+    },
+    {
+     "as_name": "Level 3 Parent, LLC",
+     "asn": "AS3356",
+     "country": "US",
+     "ip": "4.15.248.94"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 23408,
+   "probe_asn": 63318,
+   "probe_description": "Infotec Manitoba",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "208.96.80.76"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "66.206.244.1"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "206.132.48.45"
+    },
+    {
+     "as_name": "EastLink",
+     "asn": "AS11260",
+     "country": "CA",
+     "ip": "24.139.20.162"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.103.161"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 28086,
+   "probe_asn": 11260,
+   "probe_description": "Miller Lake",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "50.72.96.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "64.59.180.69"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.61.1"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "24.244.58.157"
+    },
+    {
+     "as_name": "Shaw Communications",
+     "asn": "AS6327",
+     "country": "CA",
+     "ip": "66.163.76.22"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "184.150.169.144"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.158"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.125.83"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.202"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.51.162"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.169"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 55507,
+   "probe_asn": 6327,
+   "probe_description": "Consumer Internet (Shaw Gigabit)",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 6,
+   "unknown_hops": 0
+  },
+  {
+   "countries": [
+    "CA"
+   ],
+   "dst_addr": "167.40.79.24",
+   "dst_country": "CA",
+   "eligible": false,
+   "exchanges": [],
+   "foreign_countries": [],
+   "hops": [
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "198.98.104.65"
+    },
+    {
+     "as_name": "Beanfield Technologies Inc.",
+     "asn": "AS21949",
+     "country": "CA",
+     "ip": "199.167.153.77"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.103.94"
+    },
+    {
+     "as_name": "Bell Canada",
+     "asn": "AS577",
+     "country": "CA",
+     "ip": "204.101.103.93"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.74"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "142.124.127.196"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.51.156"
+    },
+    {
+     "as_name": null,
+     "asn": null,
+     "country": "CA",
+     "ip": "64.230.97.169"
+    }
+   ],
+   "left_country": false,
+   "measurement": 262535666,
+   "probe": 60699,
+   "probe_asn": 21949,
+   "probe_description": "",
+   "reached": false,
+   "src_country": "CA",
+   "target": "canada.ca",
+   "target_label": "Government of Canada (canada.ca)",
+   "unanswered_hops": 8,
+   "unknown_hops": 0
+  }
+ ]
+}
